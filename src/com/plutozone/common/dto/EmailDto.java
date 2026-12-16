@@ -31,10 +31,10 @@ package com.plutozone.common.dto;
 public class EmailDto {
 	
 	private String sender			= "";		// 발신자
-	private String[] to				= null;		// 수신자들	[2021-06-25][pluto@brightsoft.co.kr][REPORT: 메일만 배열 사용 가능]
-	private String[] cc				= null;		// 참조자들	[2021-06-25][pluto@brightsoft.co.kr][REPORT: 메일만 사용 가능]
-	private String[] bc				= null;		// 숨은자들	[2021-06-25][pluto@brightsoft.co.kr][REPORT: 메일만 사용 가능]
-	private String subject			= "";		// 제목		[2021-06-25][pluto@brightsoft.co.kr][REPORT: 메일 또는 LMS 등만 사용 가능]
+	private String[] to				= null;		// 수신자들	[2021-06-25][pluto#plutozone.com][REPORT: 메일만 배열 사용 가능]
+	private String[] cc				= null;		// 참조자들	[2021-06-25][pluto#plutozone.com][REPORT: 메일만 사용 가능]
+	private String[] bc				= null;		// 숨은자들	[2021-06-25][pluto#plutozone.com][REPORT: 메일만 사용 가능]
+	private String subject			= "";		// 제목		[2021-06-25][pluto#plutozone.com][REPORT: 메일 또는 LMS 등만 사용 가능]
 	private String message			= "";		// 메시지
 	
 	
