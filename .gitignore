@@ -1,6 +1,9 @@
+/resource/layout.png
+/src/com/plutozone/Security.java
+/WebContent/security.jsp
+
+
 /.project
 /.classpath
 /.settings/
-
-/WebContent/WEB-INF/classes/com/
-/WebContent/WEB-INF/classes/Hello.class
+/WebContent/WEB-INF/classes
